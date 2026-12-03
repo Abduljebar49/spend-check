@@ -1,0 +1,1 @@
+{ "name": "spend-check", "version": "1.0.0", "description": "Total this month's AI API spend per provider from CSV exports", "bin": { "spend-check": "spend-check.js" }, "scripts": { "test": "node --test" }, "license": "MIT" }
